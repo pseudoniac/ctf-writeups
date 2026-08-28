@@ -32,7 +32,7 @@ Use the table to below to navigate through the writeups part of this library.
 
 ### Section 03: 
 - Module 01: Wave a flag
-- Module 02: Tab, Tab, Attac
+- Module 02: Tab, Tab, Attack
 - Module 03: Insp3ct0r
 - Module 04: strings it
 - Module 05: First Grep

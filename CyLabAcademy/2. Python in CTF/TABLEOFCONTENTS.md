@@ -17,6 +17,9 @@ Use the list below to navigate through the writeups part of this library.
 
 
 ### Problem Set 01: 
+- [Module 01: fixme1.py](./Problem%20set%2001/01.fixme1.md)
+- [Module 02: fixme2.py](./Problem%20set%2001/02.fixme2.md)
+
 
 
 ### Problem Set 02:
