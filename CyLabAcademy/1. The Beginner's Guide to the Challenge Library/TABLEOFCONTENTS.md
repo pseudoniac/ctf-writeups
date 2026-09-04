@@ -31,12 +31,12 @@ Use the table to below to navigate through the writeups part of this library.
 - [Module 04: Bases](./Section%2002/04.Bases.md)
 
 ### Section 03: 
-- Module 01: Wave a flag
-- Module 02: Tab, Tab, Attack
-- Module 03: Insp3ct0r
-- Module 04: strings it
-- Module 05: First Grep
-- Module 06: where are the robots
+- [Module 01: Wave a flag](./Section%2003/01.waveaflag.md)
+- [Module 02: Tab, Tab, Attack](./Section%2003/02.tabtab.md)
+- [Module 03: Insp3ct0r](./Section%2003/03.inspector.md)
+- [Module 04: strings it](./Section%2003/04.stringsit.md)
+- [Module 05: First Grep](./Section%2003/05.firstGrep.md)
+- [Module 06: where are the robots](./Section%2003/06.whererobots.md)
 
 
 ### Section 04: Python Wrangling
@@ -47,9 +47,9 @@ Use the table to below to navigate through the writeups part of this library.
 - Module 05: PW Crack 5
 
 ### Section 05: 
-- Module 01: Enchance
-- Module 02: Big Zip
-- Module 03: vault-door-training
+- [Module 01: Enhance!](./Section%2005/01.Enhance.md)
+- [Module 02: Big Zip](./Section%2005/02.Bigzip.md)
+- [Module 03: vault-door-training](./Section%2005/03.vault-door-training.md)
 - Module 04: vault-door-training
 - Module 05: keygenme-py
 - Module 05: buffer overflow 0
