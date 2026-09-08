@@ -6,11 +6,15 @@ You are now viewing the introductory reading file for the following learning pat
 
 **<p style="text-align:center;">The Beginner's Guide to the Challenge</p>**
 -
+<div align="center">
+
 ![Static Badge](https://img.shields.io/badge/Sections%20-05-green)
 ![Static Badge](https://img.shields.io/badge/Modules%20-28-green)
 ![Static Badge](https://img.shields.io/badge/General_Skills-gray?)
 ![Static Badge](https://img.shields.io/badge/Easy-green?)
 ![Static Badge](https://img.shields.io/badge/Medium-yellow?)
+
+</div>
 
 
 
@@ -50,8 +54,7 @@ Use the table to below to navigate through the writeups part of this library.
 - [Module 01: Enhance!](./Section%2005/01.Enhance.md)
 - [Module 02: Big Zip](./Section%2005/02.Bigzip.md)
 - [Module 03: vault-door-training](./Section%2005/03.vault-door-training.md)
-- Module 04: vault-door-training
-- Module 05: keygenme-py
-- Module 05: buffer overflow 0
+- Module 04: keygenme-py
+- [Module 05: buffer overflow 0](./Section%2005/05.bufferoverflow.md)
   
 
