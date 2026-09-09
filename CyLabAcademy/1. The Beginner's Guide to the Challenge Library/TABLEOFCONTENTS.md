@@ -1,8 +1,3 @@
-# Introduction
-
-You are now viewing the introductory reading file for the following learning paths part of Cylab Academy platform;
-<br><br><br>
-
 
 **<p style="text-align:center;">The Beginner's Guide to the Challenge</p>**
 -
@@ -17,10 +12,10 @@ You are now viewing the introductory reading file for the following learning pat
 </div>
 
 
+**Description from site:**<br>
+*Experience our most approachable problems in this playlist that touches on every traditional CTF challenge category but focuses on General Skills.*
 
-This introductory library allows players to get used to the Cylab infrastructure in the form of simple problems. The problems cover a wide range of general skills. 
-
-Use the table to below to navigate through the writeups part of this library. 
+Use the list below to navigate through the writeups part of this library. 
 
 
 ### Section 01: Sanity
