@@ -20,9 +20,9 @@ Use the list below to navigate through the writeups part of this library.
 <!-- Vault door 2 is missing :( -->
 - [vault-door-training](../CyLabAcademy/1.%20The%20Beginner's%20Guide%20to%20the%20Challenge%20Library/Section%2005/03.vault-door-training.md)
 - [vault-door-1](./01.vault-door-1.md)
-- vault-door-3
-- vault-door-4
-- vault-door-5
+- [vault-door-3](./02.vault-door-3.md)
+- [vault-door-4](./03.vault-door-4.md)
+- [vault-door-5](./04.vault-door-5.md)
 - vault-door-6
 - vault-door-7
 - vault-door-8
