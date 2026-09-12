@@ -6,8 +6,8 @@
 ![Static Badge](https://img.shields.io/badge/Sections%20-05-green)
 ![Static Badge](https://img.shields.io/badge/Modules%20-28-green)
 ![Static Badge](https://img.shields.io/badge/General_Skills-gray?)
-![Static Badge](https://img.shields.io/badge/Easy-green?)
 ![Static Badge](https://img.shields.io/badge/Medium-yellow?)
+![Static Badge](https://img.shields.io/badge/Hard-red?)
 
 </div>
 
@@ -18,7 +18,7 @@ Use the list below to navigate through the writeups part of this library.
 
 <!-- Fix this -->
 <!-- Vault door 2 is missing :( -->
-- [vault-door-training](../CyLabAcademy/1.%20The%20Beginner's%20Guide%20to%20the%20Challenge%20Library/Section%2005/03.vault-door-training.md)
+<!-- - [vault-door-training](../1._The_Beginner's_Guide_to_the_Challenge_Library/Section_05/03.vault-door-training.md) -->
 - [vault-door-1](./01.vault-door-1.md)
 - [vault-door-3](./02.vault-door-3.md)
 - [vault-door-4](./03.vault-door-4.md)
