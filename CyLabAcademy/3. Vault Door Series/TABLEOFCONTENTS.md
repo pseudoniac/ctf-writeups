@@ -23,7 +23,8 @@ Use the list below to navigate through the writeups part of this library.
 - [vault-door-3](./02.vault-door-3.md)
 - [vault-door-4](./03.vault-door-4.md)
 - [vault-door-5](./04.vault-door-5.md)
-- vault-door-6
-- vault-door-7
-- vault-door-8
+- [vault-door-6](./05.vault-door-6.md)
+- [vault-door-7](./06.vault-door-7.md)
+- [vault-door-8](./07.vault-door-8.md)
+
   
