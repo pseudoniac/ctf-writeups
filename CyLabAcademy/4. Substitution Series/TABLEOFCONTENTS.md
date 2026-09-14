@@ -15,6 +15,6 @@ Use the list below to navigate through the writeups part of this library.
 
 
 - [substitution0](./01.substitution0.md)
-- [substitution1]
+- [substitution1](./02.substitution1.md)
 - [substitution2]
 
