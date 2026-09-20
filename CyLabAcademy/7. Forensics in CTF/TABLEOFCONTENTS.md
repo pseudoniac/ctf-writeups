@@ -2,8 +2,8 @@
 -
 <div align="center">
 
-![Static Badge](https://img.shields.io/badge/Challenges%20-09-green)
-![Static Badge](https://img.shields.io/badge/Cryptography-gray?)
+![Static Badge](https://img.shields.io/badge/Challenges%20-14-green)
+![Static Badge](https://img.shields.io/badge/Forensics-gray?)
 ![Static Badge](https://img.shields.io/badge/Easy-green?)
 ![Static Badge](https://img.shields.io/badge/Medium-yellow?)
 
