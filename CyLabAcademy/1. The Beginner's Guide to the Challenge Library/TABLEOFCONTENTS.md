@@ -1,6 +1,9 @@
+<div align="center">
 
-**<p style="text-align:center;">The Beginner's Guide to the Challenge</p>**
+The Beginner's Guide to the Challenge
 -
+</div>
+
 <div align="center">
 
 ![Static Badge](https://img.shields.io/badge/Sections%20-05-green)
@@ -39,17 +42,18 @@ Use the list below to navigate through the writeups part of this library.
 
 
 ### Section 04: Python Wrangling
-- Module 01: PW Crack 1
-- Module 02: PW Crack 2
-- Module 03: PW Crack 3
-- Module 04: PW Crack 4
-- Module 05: PW Crack 5
+- [Module 01: Python Wrangling](./Section%2004/01.pythonwrang.md)
+- Module 02: PW Crack 1
+- Module 03: PW Crack 2
+- Module 04: PW Crack 3
+- Module 05: PW Crack 4
+- Module 06: PW Crack 5
 
 ### Section 05: 
 - [Module 01: Enhance!](./Section%2005/01.Enhance.md)
 - [Module 02: Big Zip](./Section%2005/02.Bigzip.md)
 - [Module 03: vault-door-training](./Section%2005/03.vault-door-training.md)
-- Module 04: keygenme-py
+- [Module 04: keygenme-py](./Section%2005/04.keygenmepy.md)
 - [Module 05: buffer overflow 0](./Section%2005/05.bufferoverflow.md)
   
 
